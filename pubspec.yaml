@@ -1,0 +1,41 @@
+name: iteral_feedback
+description: In-app bug reports and ideas for Iteral. Sends them with device details and an optional screenshot to your project's Inbox.
+version: 0.1.0
+homepage: https://iteral.web.app
+repository: https://github.com/iteral/iteral_feedback
+issue_tracker: https://github.com/iteral/iteral_feedback/issues
+topics:
+  - feedback
+  - bug-report
+  - survey
+  - in-app-feedback
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.2.0
+  shared_preferences: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  # Inter (SIL Open Font License, fonts/OFL.txt), the type of the Iteral web app. The
+  # variable font is registered at three weights so Flutter never fakes bold; the
+  # sheet sets the weight axis itself (480 / 550 / 630, as on the web).
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: fonts/Inter.ttf
+        - asset: fonts/Inter.ttf
+          weight: 500
+        - asset: fonts/Inter.ttf
+          weight: 600
